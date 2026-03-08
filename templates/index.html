@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MovieFlix Mood Engine</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+    <main class="container">
+      <header>
+        <p class="eyebrow">Mood Cinema Intelligence</p>
+        <h1>Find movies that match your exact vibe</h1>
+        <p class="sub">AI-ranked recommendations built from real movie discourse and rich title intelligence.</p>
+      </header>
+
+      <section class="mood-panel">
+        <h2>Choose a mood</h2>
+        <div class="mood-grid">
+          {{MOOD_BUTTONS}}
+        </div>
+      </section>
+
+      <section class="results-head hidden" id="results-head">
+        <h2 id="results-title"></h2>
+        <p>Top matches optimized for quality and relevance.</p>
+      </section>
+
+      <section id="results" class="results"></section>
+      <p id="status" class="status"></p>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
